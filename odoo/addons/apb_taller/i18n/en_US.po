@@ -1,0 +1,357 @@
+# Translation of Odoo Server.
+
+# This file contains the translation of the following modules:
+
+# * apb_taller
+
+#
+
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 17.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: en_US\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. module: apb_taller
+msgid "A espera de piezas"
+msgstr "Waiting for parts"
+
+#. module: apb_taller
+msgid "Autonomo"
+msgstr "Self-employed"
+
+#. module: apb_taller
+msgid "Año"
+msgstr "Year"
+
+#. module: apb_taller
+msgid "Bastidor"
+msgstr "Chassis number"
+
+#. module: apb_taller
+msgid "Cantidad"
+msgstr "Quantity"
+
+#. module: apb_taller
+msgid "Cliente"
+msgstr "Customer"
+
+#. module: apb_taller
+msgid "Cliente:"
+msgstr "Customer:"
+
+#. module: apb_taller
+msgid "Clientes"
+msgstr "Customers"
+
+#. module: apb_taller
+msgid "Clientes del taller"
+msgstr "Workshop customers"
+
+#. module: apb_taller
+msgid "Color"
+msgstr "Color"
+
+#. module: apb_taller
+msgid "Color:"
+msgstr "Color:"
+
+#. module: apb_taller
+msgid "Combustible"
+msgstr "Fuel type"
+
+#. module: apb_taller
+msgid "Comentario al combustible"
+msgstr "Fuel comments"
+
+#. module: apb_taller
+msgid "Created by"
+msgstr "Created by"
+
+#. module: apb_taller
+msgid "Created on"
+msgstr "Created on"
+
+#. module: apb_taller
+msgid "Descripción"
+msgstr "Description"
+
+#. module: apb_taller
+msgid "Diesel"
+msgstr "Diesel"
+
+#. module: apb_taller
+msgid "Direccion"
+msgstr "Address"
+
+#. module: apb_taller
+msgid "Display Name"
+msgstr "Display Name"
+
+#. module: apb_taller
+msgid "Edad"
+msgstr "Age"
+
+#. module: apb_taller
+msgid "Electrico"
+msgstr "Electric"
+
+#. module: apb_taller
+msgid "Email"
+msgstr "Email"
+
+#. module: apb_taller
+msgid "Empresa logistica/transporte"
+msgstr "Logistics / transport company"
+
+#. module: apb_taller
+msgid "Empresa profesional"
+msgstr "Professional company"
+
+#. module: apb_taller
+msgid "Entrada"
+msgstr "Entry"
+
+#. module: apb_taller
+msgid "Estado de la orden"
+msgstr "Order status"
+
+#. module: apb_taller
+msgid "Fecha alta"
+msgstr "Start date"
+
+#. module: apb_taller
+msgid "Fecha matriculacion"
+msgstr "Registration date"
+
+#. module: apb_taller
+msgid "Fecha registro"
+msgstr "Registration date"
+
+#. module: apb_taller
+msgid "Fecha salida"
+msgstr "Exit date"
+
+#. module: apb_taller
+msgid "Fecha:"
+msgstr "Date:"
+
+#. module: apb_taller
+msgid "Finalizado"
+msgstr "Completed"
+
+#. module: apb_taller
+msgid "Foto"
+msgstr "Photo"
+
+#. module: apb_taller
+msgid "GLP"
+msgstr "LPG"
+
+#. module: apb_taller
+msgid "GNV"
+msgstr "CNG"
+
+#. module: apb_taller
+msgid "Gasolina"
+msgstr "Petrol"
+
+#. module: apb_taller
+msgid "Hibrido"
+msgstr "Hybrid"
+
+#. module: apb_taller
+msgid "Hidrogeno"
+msgstr "Hydrogen"
+
+#. module: apb_taller
+msgid "ID Producto"
+msgstr "Product ID"
+
+#. module: apb_taller
+msgid "Indica algun comentario adicional al combustible"
+msgstr "Add additional fuel comments"
+
+#. module: apb_taller
+msgid "Introduce el año del vehiculo."
+msgstr "Enter the vehicle year."
+
+#. module: apb_taller
+msgid "Introduce el color del vehiculo."
+msgstr "Enter the vehicle color."
+
+#. module: apb_taller
+msgid "Introduce el email del cliente."
+msgstr "Enter the customer email."
+
+#. module: apb_taller
+msgid "Introduce el modelo del vehiculo."
+msgstr "Enter the vehicle model."
+
+#. module: apb_taller
+msgid "Introduce el nombre del cliente."
+msgstr "Enter the customer name."
+
+#. module: apb_taller
+msgid "Introduce el numero de bastidor del vehiculo."
+msgstr "Enter the vehicle chassis number."
+
+#. module: apb_taller
+msgid "Introduce el numero de kilometros del vehiculo."
+msgstr "Enter the vehicle mileage."
+
+#. module: apb_taller
+msgid "Introduce el numero de la orden."
+msgstr "Enter the order number."
+
+#. module: apb_taller
+msgid "Introduce el telefono del cliente."
+msgstr "Enter the customer phone number."
+
+#. module: apb_taller
+msgid "Introduce la direccion del cliente."
+msgstr "Enter the customer address."
+
+#. module: apb_taller
+msgid "Introduce la edad del cliente."
+msgstr "Enter the customer age."
+
+#. module: apb_taller
+msgid "Introduce la fecha de matriculacion del vehiculo."
+msgstr "Enter the vehicle registration date."
+
+#. module: apb_taller
+msgid "Introduce la fecha de registro del cliente."
+msgstr "Enter the customer registration date."
+
+#. module: apb_taller
+msgid "Introduce la fecha de registro del vehiculo."
+msgstr "Enter the vehicle registration date."
+
+#. module: apb_taller
+msgid "Introduce la fecha de salida de la orden."
+msgstr "Enter the order exit date."
+
+#. module: apb_taller
+msgid "Introduce la fecha del alta de la orden."
+msgstr "Enter the order start date."
+
+#. module: apb_taller
+msgid "Introduce la marca del vehiculo."
+msgstr "Enter the vehicle brand."
+
+#. module: apb_taller
+msgid "Introduce la matricula del vehiculo."
+msgstr "Enter the vehicle plate number."
+
+#. module: apb_taller
+msgid "Kilometraje"
+msgstr "Mileage"
+
+#. module: apb_taller
+msgid "Last Updated by"
+msgstr "Last Updated by"
+
+#. module: apb_taller
+msgid "Last Updated on"
+msgstr "Last Updated on"
+
+#. module: apb_taller
+msgid "Líneas de Trabajo"
+msgstr "Work lines"
+
+#. module: apb_taller
+msgid "Líneas de trabajo de una orden"
+msgstr "Work lines of an order"
+
+#. module: apb_taller
+msgid "Marca"
+msgstr "Brand"
+
+#. module: apb_taller
+msgid "Matricula"
+msgstr "Plate number"
+
+#. module: apb_taller
+msgid "Matrícula:"
+msgstr "Plate:"
+
+#. module: apb_taller
+msgid "Modelo"
+msgstr "Model"
+
+#. module: apb_taller
+msgid "Nombre Cliente"
+msgstr "Customer name"
+
+#. module: apb_taller
+msgid "Numero de la orden de trabajo"
+msgstr "Work order number"
+
+#. module: apb_taller
+msgid "Orden"
+msgstr "Order"
+
+#. module: apb_taller
+msgid "Orden:"
+msgstr "Order:"
+
+#. module: apb_taller
+msgid "Ordenes de trabajo del taller"
+msgstr "Workshop work orders"
+
+#. module: apb_taller
+msgid "Particular"
+msgstr "Private customer"
+
+#. module: apb_taller
+msgid "Precio total"
+msgstr "Total price"
+
+#. module: apb_taller
+msgid "Precio unitario"
+msgstr "Unit price"
+
+#. module: apb_taller
+msgid "Revision mecanica"
+msgstr "Mechanical inspection"
+
+#. module: apb_taller
+msgid "Sin eleccion"
+msgstr "No selection"
+
+#. module: apb_taller
+msgid "Sin seleccion"
+msgstr "No selection"
+
+#. module: apb_taller
+msgid "Taller de Reparación de Vehículos"
+msgstr "Vehicle Repair Workshop"
+
+#. module: apb_taller
+msgid "Telefono"
+msgstr "Phone"
+
+#. module: apb_taller
+msgid "Tipo Cliente"
+msgstr "Customer type"
+
+#. module: apb_taller
+msgid "Vehiculos de los clientes del taller"
+msgstr "Customer vehicles"
+
+#. module: apb_taller
+msgid "Vehículos"
+msgstr "Vehicles"
+
+#. module: apb_taller
+msgid "Órdenes"
+msgstr "Orders"

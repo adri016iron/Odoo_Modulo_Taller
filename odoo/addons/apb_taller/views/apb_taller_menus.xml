@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+  <data>
+
+    <record id="action_apb_taller_clientes" model="ir.actions.act_window">
+      <field name="name">Clientes</field>
+      <field name="res_model">apb_taller.clientes</field>
+      <field name="view_mode">tree,form</field>
+    </record>
+
+    <record id="action_apb_taller_lineas_trabajo" model="ir.actions.act_window">
+      <field name="name">Líneas de Trabajo</field>
+      <field name="res_model">apb_taller.lineas_trabajo</field>
+      <field name="view_mode">tree,form</field>
+    </record>
+
+    <record id="action_apb_taller_ordenes" model="ir.actions.act_window">
+      <field name="name">Órdenes</field>
+      <field name="res_model">apb_taller.ordenes</field>
+      <field name="view_mode">kanban,tree,form,calendar,graph,pivot</field>
+    </record>
+
+    <record id="action_apb_taller_vehiculos" model="ir.actions.act_window">
+      <field name="name">Vehículos</field>
+      <field name="res_model">apb_taller.vehiculo</field>
+      <field name="view_mode">kanban,tree,form,graph,pivot</field>
+      <field name="search_view_id" ref="apb_taller.apb_taller_vehiculo_search"/>
+    </record>
+
+    <menuitem id="menu_apb_taller_root"
+              name="Taller de Reparación de Vehículos"
+              sequence="1"
+              action="action_apb_taller_clientes"
+              web_icon="apb_taller,static/description/icon.png"
+              groups="apb_taller.group_taller_user,apb_taller.group_taller_admin"/>
+
+    <menuitem id="menu_apb_taller_clientes"
+              name="Clientes"
+              parent="menu_apb_taller_root"
+              action="action_apb_taller_clientes"
+              sequence="1"
+              groups="apb_taller.group_taller_user,apb_taller.group_taller_admin"/>
+
+    <menuitem id="menu_apb_taller_vehiculos"
+              name="Vehículos"
+              parent="menu_apb_taller_root"
+              action="action_apb_taller_vehiculos"
+              sequence="2"
+              groups="apb_taller.group_taller_user,apb_taller.group_taller_admin"/>
+
+    <menuitem id="menu_apb_taller_ordenes"
+              name="Órdenes"
+              parent="menu_apb_taller_root"
+              action="action_apb_taller_ordenes"
+              sequence="3"
+              groups="apb_taller.group_taller_admin"/>
+
+    <menuitem id="menu_apb_taller_lineas_trabajo"
+              name="Líneas de Trabajo"
+              parent="menu_apb_taller_root"
+              action="action_apb_taller_lineas_trabajo"
+              sequence="4"
+              groups="apb_taller.group_taller_admin"/>
+
+  </data>
+</odoo>

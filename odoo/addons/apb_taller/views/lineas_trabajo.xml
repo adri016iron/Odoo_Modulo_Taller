@@ -1,0 +1,37 @@
+<odoo>
+  <data>
+
+    <record id="apb_taller_lineas_trabajo_tree" model="ir.ui.view">
+      <field name="name">apb_taller.lineas_trabajo.tree</field>
+      <field name="model">apb_taller.lineas_trabajo</field>
+      <field name="arch" type="xml">
+        <tree>
+          <field name="descripcion"/>
+          <field name="id_producto"/>
+          <field name="cantidad"/>
+          <field name="precio_unitario"/>
+          <field name="precio_total"/>
+          <field name="id_order"/>
+        </tree>
+      </field>
+    </record>
+
+    <record id="apb_taller_lineas_trabajo_form" model="ir.ui.view">
+      <field name="name">apb_taller.lineas_trabajo.form</field>
+      <field name="model">apb_taller.lineas_trabajo</field>
+      <field name="arch" type="xml">
+        <form>
+          <group>
+            <field name="descripcion"/>
+            <field name="id_producto"/>
+            <field name="cantidad"/>
+            <field name="precio_unitario"/>
+            <field name="precio_total"/>
+            <field name="id_order"/>
+          </group>
+        </form>
+      </field>
+    </record>
+
+  </data>
+</odoo>

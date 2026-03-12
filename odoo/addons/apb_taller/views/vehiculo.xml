@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+  <data>
+    <record id="apb_taller_vehiculo_tree" model="ir.ui.view">
+      <field name="name">apb_taller.vehiculo.tree</field>
+      <field name="model">apb_taller.vehiculo</field>
+      <field name="arch" type="xml">
+        <tree>
+          <field name="matricula"/>
+          <field name="marca"/>
+          <field name="modelo"/>
+          <field name="year"/>
+          <field name="color"/>
+          <field name="kilometraje"/>
+          <field name="combustible"/>
+          <field name="fecha_registro"/>
+          <field name="id_cliente"/>
+        </tree>
+      </field>
+    </record>
+
+    <record id="apb_taller_vehiculo_form" model="ir.ui.view">
+      <field name="name">apb_taller.vehiculo.form</field>
+      <field name="model">apb_taller.vehiculo</field>
+      <field name="arch" type="xml">
+        <form>
+          <sheet>
+            <group>
+              <field name="image_128" widget="image" class="oe_avatar"/>
+            </group>
+
+            <group>
+              <field name="matricula"/>
+              <field name="marca"/>
+              <field name="modelo"/>
+              <field name="year"/>
+              <field name="color"/>
+              <field name="bastidor"/>
+              <field name="kilometraje"/>
+              <field name="combustible"/>
+              <field name="comentarios_combustible"/>
+              <field name="fecha_registro"/>
+              <field name="fecha_matriculacion"/>
+              <field name="id_cliente"/>
+            </group>
+
+            <group string="Órdenes">
+              <field name="ordenes_ids" widget="many2many_tags"/>
+            </group>
+          </sheet>
+        </form>
+      </field>
+    </record>
+
+    <record id="view_apb_taller_vehiculo_kanban" model="ir.ui.view">
+      <field name="name">apb_taller.vehiculo.kanban</field>
+      <field name="model">apb_taller.vehiculo</field>
+      <field name="arch" type="xml">
+        <kanban default_group_by="id_cliente">
+          <field name="matricula"/>
+          <field name="marca"/>
+          <field name="modelo"/>
+          <field name="color"/>
+          <field name="id_cliente"/>
+          <field name="image_128"/>
+
+          <templates>
+            <t t-name="kanban-box">
+              <div class="oe_kanban_global_click o_kanban_record">
+                <div class="o_kanban_record_top d-flex">
+                  <div class="me-2">
+                    <img t-if="record.image_128.raw_value"
+                         t-att-src="kanban_image('apb_taller.vehiculo', 'image_128', record.id.raw_value)"
+                         class="o_kanban_avatar"
+                         style="width:64px;height:64px;object-fit:cover;border-radius:8px;"/>
+                  </div>
+
+                  <div>
+                    <strong>
+                      <t t-esc="record.marca.value"/> <t t-esc="record.modelo.value"/>
+                    </strong>
+                    <div>Matrícula: <t t-esc="record.matricula.value"/></div>
+                    <div>Color: <t t-esc="record.color.value"/></div>
+                    <div class="text-muted">Cliente: <t t-esc="record.id_cliente.value"/></div>
+                  </div>
+                </div>
+              </div>
+            </t>
+          </templates>
+        </kanban>
+      </field>
+    </record>
+
+    <record id="apb_taller_vehiculo_graph" model="ir.ui.view">
+      <field name="name">apb_taller.vehiculo.graph</field>
+      <field name="model">apb_taller.vehiculo</field>
+      <field name="arch" type="xml">
+        <graph string="Vehículos por marca" type="bar">
+          <field name="marca" type="row"/>
+          <field name="vehicle_count" type="measure" widget="float_time"/>
+        </graph>
+      </field>
+    </record>
+
+    <record id="apb_taller_vehiculo_pivot" model="ir.ui.view">
+      <field name="name">apb_taller.vehiculo.pivot</field>
+      <field name="model">apb_taller.vehiculo</field>
+      <field name="arch" type="xml">
+        <pivot string="Análisis de vehículos">
+          <field name="marca" type="row"/>
+          <field name="combustible" type="col"/>
+          <field name="vehicle_count" type="measure"/>
+        </pivot>
+      </field>
+    </record>
+
+    <record id="apb_taller_vehiculo_form_inherit" model="ir.ui.view">
+      <field name="name">apb_taller.vehiculo.form.inherit.extra</field>
+      <field name="model">apb_taller.vehiculo</field>
+      <field name="inherit_id" ref="apb_taller_vehiculo_form"/>
+      <field name="arch" type="xml">
+        <xpath expr="//form/sheet" position="inside">
+          <group string="Información adicional">
+            <field name="user_id"/>
+            <field name="vehicle_count" readonly="1"/>
+          </group>
+        </xpath>
+      </field>
+    </record>
+
+
+  </data>
+</odoo>

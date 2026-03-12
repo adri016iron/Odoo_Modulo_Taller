@@ -1,0 +1,470 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* apb_taller
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 17.0-20251008\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-01-20 11:22+0000\n"
+"PO-Revision-Date: 2026-01-20 11:22+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: apb_taller
+#: model:ir.model.fields.selection,name:apb_taller.selection__apb_taller_ordenes__estado__2
+msgid "A espera de piezas"
+msgstr ""
+
+#. module: apb_taller
+#: model:ir.model.fields.selection,name:apb_taller.selection__apb_taller_clientes__tipo_cliente__3
+msgid "Autonomo"
+msgstr ""
+
+#. module: apb_taller
+#: model:ir.model.fields,field_description:apb_taller.field_apb_taller_vehiculo__year
+msgid "Año"
+msgstr ""
+
+#. module: apb_taller
+#: model:ir.model.fields,field_description:apb_taller.field_apb_taller_vehiculo__bastidor
+msgid "Bastidor"
+msgstr ""
+
+#. module: apb_taller
+#: model:ir.model.fields,field_description:apb_taller.field_apb_taller_lineas_trabajo__cantidad
+msgid "Cantidad"
+msgstr ""
+
+#. module: apb_taller
+#: model:ir.model.fields,field_description:apb_taller.field_apb_taller_ordenes__id_cliente
+#: model:ir.model.fields,field_description:apb_taller.field_apb_taller_vehiculo__id_cliente
+msgid "Cliente"
+msgstr ""
+
+#. module: apb_taller
+#: model_terms:ir.ui.view,arch_db:apb_taller.view_apb_taller_ordenes_kanban
+#: model_terms:ir.ui.view,arch_db:apb_taller.view_apb_taller_vehiculo_kanban
+msgid "Cliente:"
+msgstr ""
+
+#. module: apb_taller
+#: model:ir.actions.act_window,name:apb_taller.action_apb_taller_clientes
+#: model:ir.ui.menu,name:apb_taller.menu_apb_taller_clientes
+msgid "Clientes"
+msgstr ""
+
+#. module: apb_taller
+#: model:ir.model,name:apb_taller.model_apb_taller_clientes
+msgid "Clientes del taller"
+msgstr ""
+
+#. module: apb_taller
+#: model:ir.model.fields,field_description:apb_taller.field_apb_taller_vehiculo__color
+msgid "Color"
+msgstr ""
+
+#. module: apb_taller
+#: model_terms:ir.ui.view,arch_db:apb_taller.view_apb_taller_vehiculo_kanban
+msgid "Color:"
+msgstr ""
+
+#. module: apb_taller
+#: model:ir.model.fields,field_description:apb_taller.field_apb_taller_vehiculo__combustible
+msgid "Combustible"
+msgstr ""
+
+#. module: apb_taller
+#: model:ir.model.fields,field_description:apb_taller.field_apb_taller_vehiculo__comentarios_combustible
+msgid "Comentario al combustible"
+msgstr ""
+
+#. module: apb_taller
+#: model:ir.model.fields,field_description:apb_taller.field_apb_taller_clientes__create_uid
+#: model:ir.model.fields,field_description:apb_taller.field_apb_taller_lineas_trabajo__create_uid
+#: model:ir.model.fields,field_description:apb_taller.field_apb_taller_ordenes__create_uid
+#: model:ir.model.fields,field_description:apb_taller.field_apb_taller_vehiculo__create_uid
+msgid "Created by"
+msgstr ""
+
+#. module: apb_taller
+#: model:ir.model.fields,field_description:apb_taller.field_apb_taller_clientes__create_date
+#: model:ir.model.fields,field_description:apb_taller.field_apb_taller_lineas_trabajo__create_date
+#: model:ir.model.fields,field_description:apb_taller.field_apb_taller_ordenes__create_date
+#: model:ir.model.fields,field_description:apb_taller.field_apb_taller_vehiculo__create_date
+msgid "Created on"
+msgstr ""
+
+#. module: apb_taller
+#: model:ir.model.fields,field_description:apb_taller.field_apb_taller_lineas_trabajo__descripcion
+msgid "Descripción"
+msgstr ""
+
+#. module: apb_taller
+#: model:ir.model.fields.selection,name:apb_taller.selection__apb_taller_vehiculo__combustible__2
+msgid "Diesel"
+msgstr ""
+
+#. module: apb_taller
+#: model:ir.model.fields,field_description:apb_taller.field_apb_taller_clientes__direccion
+msgid "Direccion"
+msgstr ""
+
+#. module: apb_taller
+#: model:ir.model.fields,field_description:apb_taller.field_apb_taller_clientes__display_name
+#: model:ir.model.fields,field_description:apb_taller.field_apb_taller_lineas_trabajo__display_name
+#: model:ir.model.fields,field_description:apb_taller.field_apb_taller_ordenes__display_name
+#: model:ir.model.fields,field_description:apb_taller.field_apb_taller_vehiculo__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: apb_taller
+#: model:ir.model.fields,field_description:apb_taller.field_apb_taller_clientes__edad
+msgid "Edad"
+msgstr ""
+
+#. module: apb_taller
+#: model:ir.model.fields.selection,name:apb_taller.selection__apb_taller_vehiculo__combustible__5
+msgid "Electrico"
+msgstr ""
+
+#. module: apb_taller
+#: model:ir.model.fields,field_description:apb_taller.field_apb_taller_clientes__email
+msgid "Email"
+msgstr ""
+
+#. module: apb_taller
+#: model:ir.model.fields.selection,name:apb_taller.selection__apb_taller_clientes__tipo_cliente__1
+msgid "Empresa logistica/transporte"
+msgstr ""
+
+#. module: apb_taller
+#: model:ir.model.fields.selection,name:apb_taller.selection__apb_taller_clientes__tipo_cliente__0
+msgid "Empresa profesional"
+msgstr ""
+
+#. module: apb_taller
+#: model:ir.model.fields.selection,name:apb_taller.selection__apb_taller_ordenes__estado__0
+msgid "Entrada"
+msgstr ""
+
+#. module: apb_taller
+#: model:ir.model.fields,field_description:apb_taller.field_apb_taller_ordenes__estado
+msgid "Estado de la orden"
+msgstr ""
+
+#. module: apb_taller
+#: model:ir.model.fields,field_description:apb_taller.field_apb_taller_ordenes__fecha_alta
+msgid "Fecha alta"
+msgstr ""
+
+#. module: apb_taller
+#: model:ir.model.fields,field_description:apb_taller.field_apb_taller_vehiculo__fecha_matriculacion
+msgid "Fecha matriculacion"
+msgstr ""
+
+#. module: apb_taller
+#: model:ir.model.fields,field_description:apb_taller.field_apb_taller_clientes__fecha_registro
+#: model:ir.model.fields,field_description:apb_taller.field_apb_taller_vehiculo__fecha_registro
+msgid "Fecha registro"
+msgstr ""
+
+#. module: apb_taller
+#: model:ir.model.fields,field_description:apb_taller.field_apb_taller_ordenes__fecha_salida
+msgid "Fecha salida"
+msgstr ""
+
+#. module: apb_taller
+#: model_terms:ir.ui.view,arch_db:apb_taller.view_apb_taller_ordenes_kanban
+msgid "Fecha:"
+msgstr ""
+
+#. module: apb_taller
+#: model:ir.model.fields.selection,name:apb_taller.selection__apb_taller_ordenes__estado__3
+msgid "Finalizado"
+msgstr ""
+
+#. module: apb_taller
+#: model:ir.model.fields,field_description:apb_taller.field_apb_taller_vehiculo__image_128
+msgid "Foto"
+msgstr ""
+
+#. module: apb_taller
+#: model:ir.model.fields.selection,name:apb_taller.selection__apb_taller_vehiculo__combustible__3
+msgid "GLP"
+msgstr ""
+
+#. module: apb_taller
+#: model:ir.model.fields.selection,name:apb_taller.selection__apb_taller_vehiculo__combustible__7
+msgid "GNV"
+msgstr ""
+
+#. module: apb_taller
+#: model:ir.model.fields.selection,name:apb_taller.selection__apb_taller_vehiculo__combustible__1
+msgid "Gasolina"
+msgstr ""
+
+#. module: apb_taller
+#: model:ir.model.fields.selection,name:apb_taller.selection__apb_taller_vehiculo__combustible__4
+msgid "Hibrido"
+msgstr ""
+
+#. module: apb_taller
+#: model:ir.model.fields.selection,name:apb_taller.selection__apb_taller_vehiculo__combustible__6
+msgid "Hidrogeno"
+msgstr ""
+
+#. module: apb_taller
+#: model:ir.model.fields,field_description:apb_taller.field_apb_taller_clientes__id
+#: model:ir.model.fields,field_description:apb_taller.field_apb_taller_lineas_trabajo__id
+#: model:ir.model.fields,field_description:apb_taller.field_apb_taller_ordenes__id
+#: model:ir.model.fields,field_description:apb_taller.field_apb_taller_vehiculo__id
+msgid "ID"
+msgstr ""
+
+#. module: apb_taller
+#: model:ir.model.fields,field_description:apb_taller.field_apb_taller_lineas_trabajo__id_producto
+msgid "ID Producto"
+msgstr ""
+
+#. module: apb_taller
+#: model:ir.model.fields,help:apb_taller.field_apb_taller_vehiculo__comentarios_combustible
+msgid "Indica algun comentario adicional al combustible"
+msgstr ""
+
+#. module: apb_taller
+#: model:ir.model.fields,help:apb_taller.field_apb_taller_vehiculo__year
+msgid "Introduce el año del vehiculo."
+msgstr ""
+
+#. module: apb_taller
+#: model:ir.model.fields,help:apb_taller.field_apb_taller_vehiculo__color
+msgid "Introduce el color del vehiculo."
+msgstr ""
+
+#. module: apb_taller
+#: model:ir.model.fields,help:apb_taller.field_apb_taller_clientes__email
+msgid "Introduce el email del cliente."
+msgstr ""
+
+#. module: apb_taller
+#: model:ir.model.fields,help:apb_taller.field_apb_taller_vehiculo__modelo
+msgid "Introduce el modelo del vehiculo."
+msgstr ""
+
+#. module: apb_taller
+#: model:ir.model.fields,help:apb_taller.field_apb_taller_clientes__name
+msgid "Introduce el nombre del cliente."
+msgstr ""
+
+#. module: apb_taller
+#: model:ir.model.fields,help:apb_taller.field_apb_taller_vehiculo__bastidor
+msgid "Introduce el numero de bastidor del vehiculo."
+msgstr ""
+
+#. module: apb_taller
+#: model:ir.model.fields,help:apb_taller.field_apb_taller_vehiculo__kilometraje
+msgid "Introduce el numero de kilometros del vehiculo."
+msgstr ""
+
+#. module: apb_taller
+#: model:ir.model.fields,help:apb_taller.field_apb_taller_ordenes__numero_orden
+msgid "Introduce el numero de la orden."
+msgstr ""
+
+#. module: apb_taller
+#: model:ir.model.fields,help:apb_taller.field_apb_taller_clientes__telefono
+msgid "Introduce el telefono del cliente."
+msgstr ""
+
+#. module: apb_taller
+#: model:ir.model.fields,help:apb_taller.field_apb_taller_clientes__direccion
+msgid "Introduce la direccion del cliente."
+msgstr ""
+
+#. module: apb_taller
+#: model:ir.model.fields,help:apb_taller.field_apb_taller_clientes__edad
+msgid "Introduce la edad del cliente."
+msgstr ""
+
+#. module: apb_taller
+#: model:ir.model.fields,help:apb_taller.field_apb_taller_vehiculo__fecha_matriculacion
+msgid "Introduce la fecha de matriculacion del vehiculo."
+msgstr ""
+
+#. module: apb_taller
+#: model:ir.model.fields,help:apb_taller.field_apb_taller_clientes__fecha_registro
+msgid "Introduce la fecha de registro del cliente."
+msgstr ""
+
+#. module: apb_taller
+#: model:ir.model.fields,help:apb_taller.field_apb_taller_vehiculo__fecha_registro
+msgid "Introduce la fecha de registro del vehiculo."
+msgstr ""
+
+#. module: apb_taller
+#: model:ir.model.fields,help:apb_taller.field_apb_taller_ordenes__fecha_salida
+msgid "Introduce la fecha de salida de la orden."
+msgstr ""
+
+#. module: apb_taller
+#: model:ir.model.fields,help:apb_taller.field_apb_taller_ordenes__fecha_alta
+msgid "Introduce la fecha del alta de la orden."
+msgstr ""
+
+#. module: apb_taller
+#: model:ir.model.fields,help:apb_taller.field_apb_taller_vehiculo__marca
+msgid "Introduce la marca del vehiculo."
+msgstr ""
+
+#. module: apb_taller
+#: model:ir.model.fields,help:apb_taller.field_apb_taller_vehiculo__matricula
+msgid "Introduce la matricula del vehiculo."
+msgstr ""
+
+#. module: apb_taller
+#: model:ir.model.fields,field_description:apb_taller.field_apb_taller_vehiculo__kilometraje
+msgid "Kilometraje"
+msgstr ""
+
+#. module: apb_taller
+#: model:ir.model.fields,field_description:apb_taller.field_apb_taller_clientes__write_uid
+#: model:ir.model.fields,field_description:apb_taller.field_apb_taller_lineas_trabajo__write_uid
+#: model:ir.model.fields,field_description:apb_taller.field_apb_taller_ordenes__write_uid
+#: model:ir.model.fields,field_description:apb_taller.field_apb_taller_vehiculo__write_uid
+msgid "Last Updated by"
+msgstr ""
+
+#. module: apb_taller
+#: model:ir.model.fields,field_description:apb_taller.field_apb_taller_clientes__write_date
+#: model:ir.model.fields,field_description:apb_taller.field_apb_taller_lineas_trabajo__write_date
+#: model:ir.model.fields,field_description:apb_taller.field_apb_taller_ordenes__write_date
+#: model:ir.model.fields,field_description:apb_taller.field_apb_taller_vehiculo__write_date
+msgid "Last Updated on"
+msgstr ""
+
+#. module: apb_taller
+#: model:ir.actions.act_window,name:apb_taller.action_apb_taller_lineas_trabajo
+#: model:ir.ui.menu,name:apb_taller.menu_apb_taller_lineas_trabajo
+msgid "Líneas de Trabajo"
+msgstr ""
+
+#. module: apb_taller
+#: model:ir.model,name:apb_taller.model_apb_taller_lineas_trabajo
+msgid "Líneas de trabajo de una orden"
+msgstr ""
+
+#. module: apb_taller
+#: model:ir.model.fields,field_description:apb_taller.field_apb_taller_vehiculo__marca
+msgid "Marca"
+msgstr ""
+
+#. module: apb_taller
+#: model:ir.model.fields,field_description:apb_taller.field_apb_taller_vehiculo__matricula
+msgid "Matricula"
+msgstr ""
+
+#. module: apb_taller
+#: model_terms:ir.ui.view,arch_db:apb_taller.view_apb_taller_vehiculo_kanban
+msgid "Matrícula:"
+msgstr ""
+
+#. module: apb_taller
+#: model:ir.model.fields,field_description:apb_taller.field_apb_taller_vehiculo__modelo
+msgid "Modelo"
+msgstr ""
+
+#. module: apb_taller
+#: model:ir.model.fields,field_description:apb_taller.field_apb_taller_clientes__name
+msgid "Nombre Cliente"
+msgstr ""
+
+#. module: apb_taller
+#: model:ir.model.fields,field_description:apb_taller.field_apb_taller_ordenes__numero_orden
+msgid "Numero de la orden de trabajo"
+msgstr ""
+
+#. module: apb_taller
+#: model:ir.model.fields,field_description:apb_taller.field_apb_taller_lineas_trabajo__id_order
+msgid "Orden"
+msgstr ""
+
+#. module: apb_taller
+#: model_terms:ir.ui.view,arch_db:apb_taller.view_apb_taller_ordenes_kanban
+msgid "Orden:"
+msgstr ""
+
+#. module: apb_taller
+#: model:ir.model,name:apb_taller.model_apb_taller_ordenes
+msgid "Ordenes de trabajo del taller"
+msgstr ""
+
+#. module: apb_taller
+#: model:ir.model.fields.selection,name:apb_taller.selection__apb_taller_clientes__tipo_cliente__2
+msgid "Particular"
+msgstr ""
+
+#. module: apb_taller
+#: model:ir.model.fields,field_description:apb_taller.field_apb_taller_lineas_trabajo__precio_total
+msgid "Precio total"
+msgstr ""
+
+#. module: apb_taller
+#: model:ir.model.fields,field_description:apb_taller.field_apb_taller_lineas_trabajo__precio_unitario
+msgid "Precio unitario"
+msgstr ""
+
+#. module: apb_taller
+#: model:ir.model.fields.selection,name:apb_taller.selection__apb_taller_ordenes__estado__1
+msgid "Revision mecanica"
+msgstr ""
+
+#. module: apb_taller
+#: model:ir.model.fields.selection,name:apb_taller.selection__apb_taller_vehiculo__combustible__0
+msgid "Sin eleccion"
+msgstr ""
+
+#. module: apb_taller
+#: model:ir.model.fields.selection,name:apb_taller.selection__apb_taller_clientes__tipo_cliente__4
+msgid "Sin seleccion"
+msgstr ""
+
+#. module: apb_taller
+#: model:ir.ui.menu,name:apb_taller.menu_apb_taller_root
+msgid "Taller de Reparación de Vehículos"
+msgstr ""
+
+#. module: apb_taller
+#: model:ir.model.fields,field_description:apb_taller.field_apb_taller_clientes__telefono
+msgid "Telefono"
+msgstr ""
+
+#. module: apb_taller
+#: model:ir.model.fields,field_description:apb_taller.field_apb_taller_clientes__tipo_cliente
+msgid "Tipo Cliente"
+msgstr ""
+
+#. module: apb_taller
+#: model:ir.model,name:apb_taller.model_apb_taller_vehiculo
+msgid "Vehiculos de los clientes del taller"
+msgstr ""
+
+#. module: apb_taller
+#: model:ir.actions.act_window,name:apb_taller.action_apb_taller_vehiculos
+#: model:ir.model.fields,field_description:apb_taller.field_apb_taller_clientes__vehiculos
+#: model:ir.model.fields,field_description:apb_taller.field_apb_taller_ordenes__vehiculos_ids
+#: model:ir.ui.menu,name:apb_taller.menu_apb_taller_vehiculos
+msgid "Vehículos"
+msgstr ""
+
+#. module: apb_taller
+#: model:ir.actions.act_window,name:apb_taller.action_apb_taller_ordenes
+#: model:ir.model.fields,field_description:apb_taller.field_apb_taller_clientes__historial_ordenes
+#: model:ir.model.fields,field_description:apb_taller.field_apb_taller_vehiculo__ordenes_ids
+#: model:ir.ui.menu,name:apb_taller.menu_apb_taller_ordenes
+msgid "Órdenes"
+msgstr ""

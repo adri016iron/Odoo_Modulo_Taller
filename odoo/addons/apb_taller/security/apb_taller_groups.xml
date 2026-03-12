@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+  <data noupdate="0">
+
+    <record id="module_category_apb_taller" model="ir.module.category">
+      <field name="name">Taller</field>
+      <field name="sequence">30</field>
+    </record>
+
+    <record id="group_taller_user" model="res.groups">
+      <field name="name">Usuario Taller</field>
+      <field name="category_id" ref="module_category_apb_taller"/>
+    </record>
+
+    <record id="group_taller_admin" model="res.groups">
+      <field name="name">Administrador Taller</field>
+      <field name="category_id" ref="module_category_apb_taller"/>
+      <field name="implied_ids" eval="[(4, ref('apb_taller.group_taller_user'))]"/>
+    </record>
+
+  </data>
+</odoo>

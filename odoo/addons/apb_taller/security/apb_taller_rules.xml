@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+  <data noupdate="0">
+
+    <record id="rule_clientes_user_own" model="ir.rule">
+      <field name="name">Clientes: solo propios (Usuario)</field>
+      <field name="model_id" ref="model_apb_taller_clientes"/>
+      <field name="domain_force">[('user_id', '=', user.id)]</field>
+      <field name="groups" eval="[(4, ref('apb_taller.group_apb_taller_user'))]"/>
+    </record>
+
+    <record id="rule_vehiculos_user_own" model="ir.rule">
+      <field name="name">Vehículos: solo de mis clientes</field>
+      <field name="model_id" ref="model_apb_taller_vehiculo"/>
+      <field name="domain_force">[('id_cliente.user_id', '=', user.id)]</field>
+      <field name="groups" eval="[(4, ref('apb_taller.group_apb_taller_user'))]"/>
+    </record>
+
+    <record id="rule_ordenes_user_own" model="ir.rule">
+      <field name="name">Órdenes: solo de mis clientes</field>
+      <field name="model_id" ref="model_apb_taller_ordenes"/>
+      <field name="domain_force">[('id_cliente.user_id', '=', user.id)]</field>
+      <field name="groups" eval="[(4, ref('apb_taller.group_apb_taller_user'))]"/>
+    </record>
+
+    <record id="rule_lineas_user_own" model="ir.rule">
+      <field name="name">Líneas: solo de órdenes de mis clientes</field>
+      <field name="model_id" ref="model_apb_taller_lineas_trabajo"/>
+      <field name="domain_force">[('id_order.id_cliente.user_id', '=', user.id)]</field>
+      <field name="groups" eval="[(4, ref('apb_taller.group_apb_taller_user'))]"/>
+    </record>
+
+
+  </data>
+</odoo>

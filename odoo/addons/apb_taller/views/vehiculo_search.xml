@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+  <data>
+
+    <record id="apb_taller_vehiculo_search" model="ir.ui.view">
+      <field name="name">apb_taller.vehiculo.search</field>
+      <field name="model">apb_taller.vehiculo</field>
+      <field name="arch" type="xml">
+        <search string="Buscar vehículos">
+          <field name="matricula"/>
+          <field name="marca"/>
+          <field name="modelo"/>
+          <field name="id_cliente"/>
+
+          <filter string="Con cliente" name="con_cliente" domain="[('id_cliente','!=',False)]"/>
+          <filter string="Sin cliente" name="sin_cliente" domain="[('id_cliente','=',False)]"/>
+
+          <filter string="Gasolina" name="gasolina" domain="[('combustible','=','1')]"/>
+          <filter string="Diésel" name="diesel" domain="[('combustible','=','2')]"/>
+          <filter string="Eléctrico" name="electrico" domain="[('combustible','=','5')]"/>
+
+          <group expand="0" string="Agrupar por">
+            <filter string="Cliente" name="grp_cliente" context="{'group_by':'id_cliente'}"/>
+            <filter string="Marca" name="grp_marca" context="{'group_by':'marca'}"/>
+            <filter string="Combustible" name="grp_combustible" context="{'group_by':'combustible'}"/>
+          </group>
+        </search>
+      </field>
+    </record>
+
+  </data>
+</odoo>

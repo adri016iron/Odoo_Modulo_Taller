@@ -1,0 +1,13 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_clientes_base_user,apb_taller.clientes base user,model_apb_taller_clientes,base.group_user,1,0,0,0
+access_vehiculo_base_user,apb_taller.vehiculo base user,model_apb_taller_vehiculo,base.group_user,1,0,0,0
+access_ordenes_base_user,apb_taller.ordenes base user,model_apb_taller_ordenes,base.group_user,1,0,0,0
+access_lineas_base_user,apb_taller.lineas_trabajo base user,model_apb_taller_lineas_trabajo,base.group_user,1,0,0,0
+
+access_clientes_user,apb_taller.clientes user,model_apb_taller_clientes,apb_taller.group_taller_user,1,0,0,0
+access_vehiculo_user,apb_taller.vehiculo user,model_apb_taller_vehiculo,apb_taller.group_taller_user,1,1,1,0
+
+access_clientes_admin,apb_taller.clientes admin,model_apb_taller_clientes,apb_taller.group_taller_admin,1,1,1,1
+access_vehiculo_admin,apb_taller.vehiculo admin,model_apb_taller_vehiculo,apb_taller.group_taller_admin,1,1,1,1
+access_ordenes_admin,apb_taller.ordenes admin,model_apb_taller_ordenes,apb_taller.group_taller_admin,1,1,1,1
+access_lineas_admin,apb_taller.lineas_trabajo admin,model_apb_taller_lineas_trabajo,apb_taller.group_taller_admin,1,1,1,1

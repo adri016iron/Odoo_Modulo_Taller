@@ -1,0 +1,90 @@
+<odoo>
+  <data>
+
+    <record id="apb_taller_ordenes_tree" model="ir.ui.view">
+      <field name="name">apb_taller.ordenes.tree</field>
+      <field name="model">apb_taller.ordenes</field>
+      <field name="arch" type="xml">
+        <tree>
+          <field name="numero_orden"/>
+          <field name="fecha_alta"/>
+          <field name="fecha_salida"/>
+          <field name="estado"/>
+          <field name="id_cliente"/>
+        </tree>
+      </field>
+    </record>
+
+    <record id="apb_taller_ordenes_form" model="ir.ui.view">
+      <field name="name">apb_taller.ordenes.form</field>
+      <field name="model">apb_taller.ordenes</field>
+      <field name="arch" type="xml">
+        <form>
+          <sheet>
+            <group>
+              <field name="numero_orden"/>
+              <field name="fecha_alta"/>
+              <field name="fecha_salida"/>
+              <field name="estado"/>
+              <field name="id_cliente"/>
+            </group>
+
+            <group string="Vehículos">
+              <field name="vehiculos_ids" widget="many2many_tags"/>
+            </group>
+
+          </sheet>
+        </form>
+      </field>
+    </record>
+
+    <record id="view_apb_taller_ordenes_kanban" model="ir.ui.view">
+      <field name="name">apb_taller.ordenes.kanban</field>
+      <field name="model">apb_taller.ordenes</field>
+      <field name="arch" type="xml">
+        <kanban default_group_by="estado">
+          <field name="numero_orden"/>
+          <field name="id_cliente"/>
+          <field name="fecha_alta"/>
+          <field name="estado"/>
+
+          <templates>
+            <t t-name="kanban-box">
+              <div class="oe_kanban_global_click o_kanban_record">
+                <div class="o_kanban_record_top">
+                  <strong>Orden: <t t-esc="record.numero_orden.value"/></strong>
+                </div>
+
+                <div class="mt8">
+                  <div>Cliente: <t t-esc="record.id_cliente.value"/></div>
+                  <div>Fecha: <t t-esc="record.fecha_alta.value"/></div>
+                </div>
+              </div>
+            </t>
+          </templates>
+        </kanban>
+      </field>
+    </record>
+
+    <record id="view_apb_taller_ordenes_calendar" model="ir.ui.view">
+      <field name="name">apb_taller.ordenes.calendar</field>
+      <field name="model">apb_taller.ordenes</field>
+      <field name="arch" type="xml">
+        <calendar
+          string="Órdenes"
+          date_start="fecha_alta"
+          date_stop="fecha_salida"
+          color="estado"
+          mode="month"
+        >
+          <field name="numero_orden"/>
+          <field name="id_cliente"/>
+          <field name="estado"/>
+          <field name="fecha_alta"/>
+          <field name="fecha_salida"/>
+        </calendar>
+      </field>
+    </record>
+
+  </data>
+</odoo>

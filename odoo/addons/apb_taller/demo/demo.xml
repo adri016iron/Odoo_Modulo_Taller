@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<odoo>
+  <data noupdate="1">
+
+
+<record id="demo_cliente_1" model="apb_taller.clientes">
+  <field name="name">Juan Pérez</field>
+  <field name="direccion">Calle Falsa 123</field>
+  <field name="edad">35</field>
+  <field name="email">juan.perez@email.com</field>
+  <field name="telefono">123456789</field>
+  <field name="fecha_registro">2026-01-19</field>
+  <field name="tipo_cliente">2</field>
+</record>
+
+<record id="demo_cliente_2" model="apb_taller.clientes">
+  <field name="name">Ana López</field>
+  <field name="direccion">Avenida Central 456</field>
+  <field name="edad">28</field>
+  <field name="email">ana.lopez@email.com</field>
+  <field name="telefono">987654321</field>
+  <field name="fecha_registro">2026-01-18</field>
+  <field name="tipo_cliente">0</field>
+</record>
+
+<record id="demo_cliente_3" model="apb_taller.clientes">
+  <field name="name">Carlos García</field>
+  <field name="direccion">Calle Verdadera 789</field>
+  <field name="edad">42</field>
+  <field name="email">carlos.garcia@email.com</field>
+  <field name="telefono">456789123</field>
+  <field name="fecha_registro">2026-01-17</field>
+  <field name="tipo_cliente">1</field>
+</record>
+
+<record id="demo_cliente_4" model="apb_taller.clientes">
+  <field name="name">Laura Martínez</field>
+  <field name="direccion">Calle Imaginaria 321</field>
+  <field name="edad">30</field>
+  <field name="email">laura.martinez@email.com</field>
+  <field name="telefono">321654987</field>
+  <field name="fecha_registro">2026-01-16</field>
+  <field name="tipo_cliente">0</field>
+</record>
+
+<record id="demo_vehiculo_1" model="apb_taller.vehiculo">
+  <field name="image_128" type="base64" file="apb_taller/static/description/vehiculo_honda_civic.png"/>
+  <field name="matricula">1234ABC</field>
+  <field name="modelo">Civic</field>
+  <field name="marca">Honda</field>
+  <field name="color">Rojo</field>
+  <field name="year">2019</field>
+  <field name="bastidor">123456ADFS</field>
+  <field name="combustible">1</field>
+  <field name="comentarios_combustible">Mantenimiento al día, usar 95 octanos.</field>
+  <field name="kilometraje">84500</field>
+  <field name="id_cliente" ref="demo_cliente_1"/>
+  <field name="fecha_registro">2026-01-19</field>
+  <field name="fecha_matriculacion">2019-05-10</field>
+</record>
+
+<record id="demo_vehiculo_2" model="apb_taller.vehiculo">
+  <field name="image_128" type="base64" file="apb_taller/static/description/vehiculo_tesla_model3.png"/>
+  <field name="matricula">5678DEF</field>
+  <field name="modelo">Model 3</field>
+  <field name="marca">Tesla</field>
+  <field name="color">Negro</field>
+  <field name="year">2021</field>
+  <field name="bastidor">123456ADFG</field>
+  <field name="combustible">5</field>
+  <field name="comentarios_combustible">Revisión de batería recomendada.</field>
+  <field name="kilometraje">42000</field>
+  <field name="id_cliente" ref="demo_cliente_2"/>
+  <field name="fecha_registro">2026-01-18</field>
+  <field name="fecha_matriculacion">2021-09-15</field>
+</record>
+
+
+<record id="demo_vehiculo_3" model="apb_taller.vehiculo">
+  <field name="image_128" type="base64" file="apb_taller/static/description/vehiculo_ford_focus.png"/>
+  <field name="matricula">9012GHI</field>
+  <field name="modelo">Focus</field>
+  <field name="marca">Ford</field>
+  <field name="color">Azul</field>
+  <field name="year">2017</field>
+  <field name="bastidor">123456ADFT</field>
+  <field name="combustible">2</field>
+  <field name="comentarios_combustible">Filtro de gasoil revisado recientemente.</field>
+  <field name="kilometraje">132300</field>
+  <field name="id_cliente" ref="demo_cliente_1"/>
+  <field name="fecha_registro">2026-01-17</field>
+  <field name="fecha_matriculacion">2017-03-20</field>
+</record>
+
+<record id="demo_orden_1" model="apb_taller.ordenes">
+  <field name="numero_orden">1001</field>
+  <field name="fecha_alta">2026-01-19</field>
+  <field name="fecha_salida">2026-01-21</field>
+  <field name="estado">3</field>
+  <field name="id_cliente" ref="demo_cliente_1"/>
+  <field name="vehiculos_ids" eval="[(6,0,[ref('demo_vehiculo_1')])]"/>
+</record>
+
+<record id="demo_orden_2" model="apb_taller.ordenes">
+  <field name="numero_orden">1002</field>
+  <field name="fecha_alta">2026-01-18</field>
+  <field name="estado">1</field>
+  <field name="id_cliente" ref="demo_cliente_2"/>
+  <field name="vehiculos_ids" eval="[(6,0,[ref('demo_vehiculo_2')])]"/>
+</record>
+
+<record id="demo_orden_3" model="apb_taller.ordenes">
+  <field name="numero_orden">1003</field>
+  <field name="fecha_alta">2026-01-20</field>
+  <field name="estado">2</field>
+  <field name="id_cliente" ref="demo_cliente_1"/>
+  <field name="vehiculos_ids" eval="[(6,0,[ref('demo_vehiculo_1'), ref('demo_vehiculo_3')])]"/>
+</record>
+
+<record id="demo_linea_1" model="apb_taller.lineas_trabajo">
+  <field name="descripcion">Cambio de aceite y filtro</field>
+  <field name="id_producto">ACE123</field>
+  <field name="precio_unitario">50.00</field>
+  <field name="cantidad">1</field>
+  <field name="id_order" ref="demo_orden_1"/>
+</record>
+
+<record id="demo_linea_1b" model="apb_taller.lineas_trabajo">
+  <field name="descripcion">Revisión niveles y diagnóstico</field>
+  <field name="id_producto">DIA010</field>
+  <field name="precio_unitario">30.00</field>
+  <field name="cantidad">1</field>
+  <field name="id_order" ref="demo_orden_1"/>
+</record>
+
+<record id="demo_linea_2" model="apb_taller.lineas_trabajo">
+  <field name="descripcion">Revisión frenos</field>
+  <field name="id_producto">FRE456</field>
+  <field name="precio_unitario">120.00</field>
+  <field name="cantidad">1</field>
+  <field name="id_order" ref="demo_orden_2"/>
+</record>
+
+<record id="demo_linea_2b" model="apb_taller.lineas_trabajo">
+  <field name="descripcion">Sustitución pastillas delanteras</field>
+  <field name="id_producto">PAD220</field>
+  <field name="precio_unitario">85.00</field>
+  <field name="cantidad">1</field>
+  <field name="id_order" ref="demo_orden_2"/>
+</record>
+
+<record id="demo_linea_3" model="apb_taller.lineas_trabajo">
+  <field name="descripcion">Pedido de piezas (espera)</field>
+  <field name="id_producto">PZA999</field>
+  <field name="precio_unitario">0.00</field>
+  <field name="cantidad">1</field>
+  <field name="id_order" ref="demo_orden_3"/>
+</record>
+
+  </data>
+</odoo>
